@@ -1,0 +1,13 @@
+node_modules/
+dist/
+dist-server/
+.env
+*.log
+*.tgz
+*.zip
+*.pdf
+*.jpg
+spherexplorer-*
+FULL_WEBSITE_SOURCE_CODE.txt
+MOVIESYNC_FULL_SOURCE_CODE.txt
+streamsquad.html
